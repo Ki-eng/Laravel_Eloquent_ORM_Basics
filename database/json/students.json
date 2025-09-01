@@ -1,0 +1,35 @@
+[
+    {
+        "name" : "kiran",
+        "city" : "lahore",
+        "age"  : "21"
+        
+    },
+    {
+        "name" : "aimun",
+        "city" : "karachi",
+        "age"  : "22"
+    
+
+    },
+    {
+        "name" : "sumbal",
+        "city" : "multan",
+        "age"  : "23"
+       
+
+    },
+    {
+        "name" : "faheem",
+        "city" : "islamabad",
+        "age"  : "22"
+        
+
+    },
+    {
+        "name" : "waseem",
+        "city" : "peshawar",
+        "age"  : "23"
+
+    }
+]
